@@ -3,15 +3,15 @@
 
 The brief asks for one one-liner joke of up to 200 characters: a
 fast setup, a real turn in the last few words, freshness, economy.
-Version 4, the meta-comedian mechanism: the act before the narrator
-performs his entire set, and instead of outrage the narrator
-reframes the theft as a free rehearsal — then the closing tag
-"went home" lands the second beat, because his set is already done.
+Version 5, the object value-inversion mechanism: "limited edition"
+promises scarcity value, but the resale price comes in below the
+regular pair, and the final word reveals what was actually limited
+all along — demand.
 """
 
 JOKE = (
-    "The comedian before me did my entire set, so I thanked him "
-    "for the rehearsal and went home."
+    "My limited-edition sneakers resold for less than the regular "
+    "pair — apparently the limit was demand."
 )
 
 
