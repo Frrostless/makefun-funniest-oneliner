@@ -3,15 +3,16 @@
 
 The brief asks for one one-liner joke of up to 200 characters: a
 fast setup, a real turn in the last few words, freshness, economy.
-Version 2, the device-praise mechanism: a smartwatch congratulates
-the narrator on 10,000 steps, and the turn reveals every step was
-pacing while waiting for the watch itself to charge. The number is
-load-bearing — the achievement and the wait are the same steps.
+Version 1, the evidence-fraud mechanism: a brother sends daily
+photos of thriving plants while the narrator travels, and the last
+four words reveal every photo was taken on day one. The brother's
+own caption, "doing great", is the second lie the reveal exposes.
 """
 
 JOKE = (
-    "My smartwatch congratulated me on 10,000 steps, and every "
-    "one was me pacing while I waited for it to charge."
+    "I asked my brother to water my plants while I traveled; he "
+    "sent daily photos captioned 'doing great' — every one taken "
+    "on day one."
 )
 
 
