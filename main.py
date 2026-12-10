@@ -3,16 +3,15 @@
 
 The brief asks for one one-liner joke of up to 200 characters: a
 fast setup, a real turn in the last few words, freshness, economy.
-Version 1, the evidence-fraud mechanism: a brother sends daily
-photos of thriving plants while the narrator travels, and the last
-four words reveal every photo was taken on day one. The brother's
-own caption, "doing great", is the second lie the reveal exposes.
+Version 4, the meta-comedian mechanism: the act before the narrator
+performs his entire set, and instead of outrage the narrator
+reframes the theft as a free rehearsal — then the closing tag
+"went home" lands the second beat, because his set is already done.
 """
 
 JOKE = (
-    "I asked my brother to water my plants while I traveled; he "
-    "sent daily photos captioned 'doing great' — every one taken "
-    "on day one."
+    "The comedian before me did my entire set, so I thanked him "
+    "for the rehearsal and went home."
 )
 
 
