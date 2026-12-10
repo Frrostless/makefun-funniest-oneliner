@@ -3,15 +3,15 @@
 
 The brief asks for one one-liner joke of up to 200 characters: a
 fast setup, a real turn in the last few words, freshness, economy.
-Version 3, the phrase-turn mechanism: the narrator hides behind
-"basically done", and the boss takes the hedge literally, asking
-him to present the basically part. The second person's short reply
-is the turn — the narrator's own words become the assignment.
+Version 2, the device-praise mechanism: a smartwatch congratulates
+the narrator on 10,000 steps, and the turn reveals every step was
+pacing while waiting for the watch itself to charge. The number is
+load-bearing — the achievement and the wait are the same steps.
 """
 
 JOKE = (
-    "I told my boss the report was 'basically done,' and he "
-    "said, 'Perfect — present the basically part.'"
+    "My smartwatch congratulated me on 10,000 steps, and every "
+    "one was me pacing while I waited for it to charge."
 )
 
 
