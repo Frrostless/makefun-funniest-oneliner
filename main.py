@@ -3,15 +3,15 @@
 
 The brief asks for one one-liner joke of up to 200 characters: a
 fast setup, a real turn in the last few words, freshness, economy.
-Version 6, the misdirected-help mechanism: a neighbour helps with
-the move by labelling every box "fragile" — the label is the setup,
-and the closing word "bricks" reveals the one box the label could
-never describe, re-reading the whole act of help as its opposite.
+Version 7, the receipt-arithmetic mechanism: a $90 taxi split four
+ways should cost $22.50, yet the narrator paid $40 — the closing
+words "also the destination" make the reader do the subtraction
+and find the narrator charged for being where the ride ended.
 """
 
 JOKE = (
-    "My neighbor helped me move by labeling every box \"fragile,\" "
-    "including the one marked \"bricks.\""
+    "I split the $90 taxi four ways and paid $40 — apparently I "
+    "was also the destination."
 )
 
 
