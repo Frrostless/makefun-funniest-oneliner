@@ -3,15 +3,16 @@
 
 The brief asks for one one-liner joke of up to 200 characters: a
 fast setup, a real turn in the last few words, freshness, economy.
-Version 7, the receipt-arithmetic mechanism: a $90 taxi split four
-ways should cost $22.50, yet the narrator paid $40 — the closing
-words "also the destination" make the reader do the subtraction
-and find the narrator charged for being where the ride ended.
+Version 8, the device-praise mechanism: a screen-time report calls
+Sunday "a masterpiece," and the narrator treats the verdict as art
+criticism — signing the work and going back to bed. The closing
+words make the reader complete the second beat: the masterpiece
+was a day spent doing nothing.
 """
 
 JOKE = (
-    "I split the $90 taxi four ways and paid $40 — apparently I "
-    "was also the destination."
+    "My screen-time report called Sunday \"a masterpiece,\" so I "
+    "signed it and went back to bed."
 )
 
 
